@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "PageProof Clip",
+  "version": "0.1.0",
+  "description": "Local page checks, notes, and export for ops and QA teams.",
+  "action": {
+    "default_title": "PageProof Clip",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "scripting", "storage"]
+}

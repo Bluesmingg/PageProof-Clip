@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PageProof Clip</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">PageProof Clip</p>
+        <h1 data-i18n="title">页面检查与摘录</h1>
+      </div>
+      <div class="lang-switch" aria-label="Language">
+        <button type="button" data-lang="zh" class="active">中</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+    </header>
+
+    <section class="scan-panel">
+      <button type="button" id="scanBtn" class="primary" data-i18n="scan">扫描当前页</button>
+      <button type="button" id="sampleBtn" class="secondary" data-i18n="sample">加载样例</button>
+      <p id="status" class="status" data-i18n="ready">准备好了。所有数据只在本地处理。</p>
+    </section>
+
+    <section class="score-grid" aria-label="Summary">
+      <article>
+        <span data-i18n="score">检查分</span>
+        <strong id="scoreValue">--</strong>
+      </article>
+      <article>
+        <span data-i18n="issues">问题</span>
+        <strong id="issueCount">0</strong>
+      </article>
+      <article>
+        <span data-i18n="fields">字段</span>
+        <strong id="fieldCount">0</strong>
+      </article>
+    </section>
+
+    <section class="page-card">
+      <div class="section-head">
+        <h2 data-i18n="pageInfo">页面信息</h2>
+      </div>
+      <dl class="meta-list">
+        <div>
+          <dt>URL</dt>
+          <dd id="pageUrl">--</dd>
+        </div>
+        <div>
+          <dt data-i18n="pageTitle">标题</dt>
+          <dd id="pageTitle">--</dd>
+        </div>
+        <div>
+          <dt data-i18n="description">描述</dt>
+          <dd id="pageDescription">--</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="page-card">
+      <div class="section-head">
+        <h2 data-i18n="checklist">检查清单</h2>
+        <span id="passRatio">--</span>
+      </div>
+      <div id="checklist" class="checklist empty" data-i18n="noScan">还没有扫描结果。</div>
+    </section>
+
+    <section class="page-card">
+      <div class="section-head">
+        <h2 data-i18n="issueList">问题列表</h2>
+      </div>
+      <div id="issuesList" class="issues empty" data-i18n="noIssues">暂无问题。</div>
+    </section>
+
+    <section class="page-card">
+      <label for="notes" data-i18n="notes">备注</label>
+      <textarea id="notes" rows="4" data-i18n-placeholder="notesPlaceholder" placeholder="写下复查说明、客户反馈或下一步动作。"></textarea>
+    </section>
+
+    <footer class="actions">
+      <button type="button" id="exportMdBtn" class="secondary" data-i18n="exportMd">导出 Markdown</button>
+      <button type="button" id="exportCsvBtn" class="secondary" data-i18n="exportCsv">导出 CSV</button>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

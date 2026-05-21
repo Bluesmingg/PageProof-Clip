@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day Pack - Example Store</title>
+  <meta name="description" content="A compact product page for a daily carry backpack.">
+  <style>
+    body { margin: 0; font-family: Candara, "Segoe UI", sans-serif; color: #26302b; background: #f8f3e8; }
+    main { max-width: 960px; margin: 0 auto; padding: 48px 24px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+    img { width: 100%; border-radius: 10px; background: #ddd; }
+    h1 { font-family: Georgia, serif; font-size: 48px; margin: 0 0 14px; }
+    button, input { min-height: 42px; border-radius: 8px; border: 1px solid #bfb39c; padding: 0 12px; }
+    button { background: #0e6f68; color: white; font-weight: 700; }
+    form { display: grid; gap: 10px; margin-top: 18px; }
+    a { color: #0e6f68; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="grid">
+      <section>
+        <img src="sample-backpack.jpg" alt="Green commuter backpack on a desk">
+        <img src="sample-detail.jpg" alt="">
+      </section>
+      <section>
+        <h1>Day Pack</h1>
+        <p>A small backpack for work days, train rides, and short walks.</p>
+        <button type="button">Add to cart</button>
+        <button type="button" aria-label=""></button>
+        <form>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+          <input id="discount" name="discount" type="text">
+        </form>
+        <p><a href="#details">Product details</a> · <a href="#more">Read more</a></p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

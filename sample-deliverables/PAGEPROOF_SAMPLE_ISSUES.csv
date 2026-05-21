@@ -1,0 +1,5 @@
+"severity","title","detail"
+"medium","Image alt text","Some product images are missing alt text."
+"high","Form labels","One visible input does not have a label, aria-label, or placeholder."
+"medium","Button text","One button has no recognizable text."
+"low","Link text","The page uses generic link text such as Read more."
